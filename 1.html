@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Promotion - ร้านขนมหวานโฮมเมด</title>
+	<style>
+		body { font-family: system-ui, -apple-system, "Helvetica Neue", Arial; background:#FFF8FA; color:#4C2330; }
+		header { background:#F3B6C6; padding:12px; text-align:center; color:#6B3E2E; }
+		.nav { text-align:center; margin-top:8px; }
+		.nav a { margin-right: 20px; color:#6B3E2E; text-decoration:none; font-weight:600; }
+		.promo-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:16px; max-width: 1000px; margin:20px auto; padding:0 12px; }
+		.promo-card { background:#FFF1F4; padding:12px; border-radius:8px; text-align:center; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+		.promo-img { width:100%; height:160px; object-fit:cover; border-radius:6px; display:block; }
+		.img-frame { width:100%; height:160px; overflow:hidden; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.06); margin-bottom:8px; }
+		.price { font-weight:700; color:#6B3E2E; margin-top:6px; }
+		.old-price { text-decoration:line-through; color:#9a7b7b; margin-right:8px; }
+		.badge { background:#F76C6C; color:#fff; padding:4px 8px; border-radius:12px; font-size:12px; display:inline-block; margin-top:8px; }
+		.cta { background:#6B3E2E; color:#fff; padding:8px 12px; border:none; border-radius:6px; cursor:pointer; margin-top:10px; }
+		.cta:hover { background:#5A2E24; }
+		footer { text-align:center; padding:14px; background:#FFF1F4; margin-top:24px; }
+		@media (max-width:420px){ .promo-img { height:120px; } }
+		.btn { background-color: #F3B6C6; color: #6B3E2E; padding: 10px 16px; border-radius: 24px; text-decoration: none; display: inline-block; font-weight:600; transition: all 0.3s ease; }
+        .btn:hover {background-color: #EFA9BD; box-shadow: 0 8px 15px rgba(0,0,0,0.3); transform: translateY(-4px);}
+        .btn:active {transform: translateY(1px);}
+		h2 {background-color: #F3B6C6; color: #6B3E2E; padding: 12px 18px; text-align: center; border-radius: 12px; display: inline-block; margin-top: auto;}
+	</style>
+</head>
+<body>
+	<header>
+		<h1>โปรโมชั่น</h1>
+	</header>
+
+	<div class="nav">
+		<a href="index.html" class="btn">🏠 Home</a>
+		<a href="1.html" class="btn">🔥 Promotion</a>
+		<a href="2.html" class="btn">🛍️ Products</a>
+		<a href="3.html" class="btn">ℹ️ About Us</a>
+		<a href="4.html" class="btn">📞 Contact</a>
+	</div>
+
+	<main>
+		<section style="max-width: 800px; margin: 40px auto; padding: 0 12px; text-align: center;">
+			<h2>โปรโมชั่นพิเศษสำหรับลูกค้าทุกท่าน!</h2>
+			<p>เรามีโปรโมชั่นสุดพิเศษสำหรับลูกค้าทุกท่านที่สั่งซื้อผ่านเว็บไซต์ของเรา รับส่วนลดสูงสุดถึง 30% สำหรับสินค้าบางรายการ และยังมีของแถมสุดน่ารักอีกมากมาย อย่าพลาดโอกาสดีๆ นี้ รีบสั่งซื้อกันเข้ามาเลย!</p>
+		</section>
+	</main>
+	<main>
+				<section class="promo-grid">
+			<article class="promo-card">
+				<div class="img-frame"><img src="images/tub1223-coffee-4435797_1920.jpg" alt="แฟรปเป้ช็อกโกแลต" class="promo-img"></div>
+				<h3>แฟรปเป้ช็อกโกแลต</h3>
+				<div><span class="old-price">฿120</span><span class="price">฿89</span></div>
+				<div class="badge">ลด 25%</div>
+				<button class="cta">สั่งซื้อเลย</button>
+			</article>
+
+			<article class="promo-card">
+				<div class="img-frame"><img src="images/slava_web-designer-cookies-8668140_1920.jpg" alt="คุกกี้โฮมเมด" class="promo-img"></div>
+				<h3>คุกกี้โฮมเมด</h3>
+				<div><span class="old-price">฿80</span><span class="price">฿59</span></div>
+				<div class="badge">ลด 26%</div>
+				<button class="cta">สั่งซื้อเลย</button>
+			</article>
+
+			<article class="promo-card">
+				<div class="img-frame"><img src="images/einladung_zum_essen-dessert-1786311_1920.jpg" alt="ขนมปังผลไม้" class="promo-img"></div>
+				<h3>ขนมปังผลไม้</h3>
+				<div><span class="old-price">฿95</span><span class="price">฿75</span></div>
+				<div class="badge">ลด 21%</div>
+				<button class="cta">สั่งซื้อเลย</button>
+			</article>
+
+			<article class="promo-card">
+				<div class="img-frame"><img src="images/sharonang-pecan-1736875_1920.jpg" alt="พายแอปเปิ้ล" class="promo-img"></div>
+				<h3>พายแอปเปิ้ลโฮมเมด</h3>
+				<div><span class="old-price">฿140</span><span class="price">฿109</span></div>
+				<div class="badge">ลด 22%</div>
+				<button class="cta">สั่งซื้อเลย</button>
+			</article>
+
+		</section>
+	</main>
+	<footer>
+		<p>ติดต่อสั่งซื้อหรือสอบถามเพิ่มเติมได้ที่อีเมล: wichayuthanvised@gmail.com</p>
+	</footer>
+</body>
+</html>
